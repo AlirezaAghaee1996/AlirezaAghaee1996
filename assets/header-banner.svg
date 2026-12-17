@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Alireza Aghaee - Senior Full-Stack Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060911" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <radialGradient id="blueGlow" cx="85%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#06B6D4" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="10%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="60%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="vertAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.45" />
+    </pattern>
+
+    <linearGradient id="gridMaskGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15" />
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15" />
+    </linearGradient>
+
+    <mask id="gridMask">
+      <rect x="0" y="0" width="1200" height="320" fill="url(#gridMaskGrad)" />
+    </mask>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="1198" height="318" rx="16" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Subtle Architectural Grid & Ambient Glows -->
+  <rect x="2" y="2" width="1196" height="316" rx="15" fill="url(#gridPattern)" mask="url(#gridMask)" />
+  <rect x="2" y="2" width="1196" height="316" rx="15" fill="url(#blueGlow)" />
+  <rect x="2" y="2" width="1196" height="316" rx="15" fill="url(#leftGlow)" />
+
+  <!-- Geometric Node Accents (Top Right) -->
+  <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1" fill="none">
+    <path d="M 860 40 L 960 40 L 1000 80 L 1140 80" />
+    <path d="M 920 120 L 1040 120 L 1080 80" />
+    <circle cx="860" cy="40" r="3" fill="#38BDF8" fill-opacity="0.45" />
+    <circle cx="1000" cy="80" r="3.5" fill="#06B6D4" fill-opacity="0.55" />
+    <circle cx="1140" cy="80" r="3" fill="#38BDF8" fill-opacity="0.45" />
+    <circle cx="920" cy="120" r="2.5" fill="#38BDF8" fill-opacity="0.35" />
+  </g>
+
+  <!-- Left Accent Bar -->
+  <rect x="52" y="58" width="4" height="196" rx="2" fill="url(#vertAccent)" />
+
+  <!-- Eyebrow Tag -->
+  <text x="76" y="78"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace"
+        font-size="13"
+        font-weight="600"
+        letter-spacing="2.2"
+        fill="#38BDF8">
+    // TEAM VANTA · 11+ YEARS IN SOFTWARE ENGINEERING
+  </text>
+
+  <!-- Primary Display Name -->
+  <text x="74" y="138"
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="50"
+        font-weight="800"
+        letter-spacing="3.5"
+        fill="#F8FAFC">
+    ALIREZA AGHAEE
+  </text>
+
+  <!-- Primary Role -->
+  <text x="76" y="182"
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="22"
+        font-weight="600"
+        letter-spacing="0.6"
+        fill="#7DD3FC">
+    Senior Full-Stack Engineer
+  </text>
+
+  <!-- Core Domains -->
+  <text x="76" y="224"
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="15.5"
+        font-weight="500"
+        letter-spacing="0.4"
+        fill="#CBD5E1">
+    JavaScript<tspan fill="#06B6D4" font-weight="700">  |  </tspan>MERN Stack<tspan fill="#06B6D4" font-weight="700">  |  </tspan>Backend Architecture<tspan fill="#06B6D4" font-weight="700">  |  </tspan>Data Science
+  </text>
+
+  <!-- Secondary Identity Line -->
+  <text x="76" y="254"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="12.5"
+        fill="#94A3B8">
+    Technical Advisor  ·  Software Architect  ·  Programming Mentor
+  </text>
+
+  <!-- Right-Side Compact Engineering Metadata Card -->
+  <g transform="translate(835, 138)">
+    <rect x="0" y="0" width="315" height="122" rx="10" fill="#0B1220" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+    <circle cx="18" cy="18" r="4" fill="#38BDF8" />
+    <circle cx="32" cy="18" r="4" fill="#06B6D4" fill-opacity="0.65" />
+    <circle cx="46" cy="18" r="4" fill="#334155" />
+    <text x="64" y="22"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="11.5"
+          fill="#64748B">
+      profile.config.ts
+    </text>
+    <line x1="14" y1="34" x2="301" y2="34" stroke="#1E293B" stroke-width="1" />
+
+    <text x="18" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748B">
+      brand: <tspan fill="#38BDF8">"Team Vanta"</tspan>
+    </text>
+    <text x="18" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748B">
+      stack: <tspan fill="#E2E8F0">"TS · React · NestJS · Python"</tspan>
+    </text>
+    <text x="18" y="100" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748B">
+      focus: <tspan fill="#22D3EE">"Systems &amp; Mentorship"</tspan>
+    </text>
+  </g>
+
+  <!-- Bottom Gradient Accent Line -->
+  <rect x="52" y="294" width="1096" height="2" rx="1" fill="url(#accentGrad)" />
+</svg>
