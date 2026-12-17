@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-alireza--aghaee--mern--dev-0D1117?style=for-the-badge&labelColor=0284C7" alt="LinkedIn Profile" />
   </a>
   <img src="https://img.shields.io/badge/Brand-Team_Vanta-0D1117?style=for-the-badge&labelColor=0E7490" alt="Team Vanta" />
-  <img src="https://img.shields.io/badge/Experience-11%2B_Years-0D1117?style=for-the-badge&labelColor=1E293B" alt="11+ Years Experience" />
+  <img src="https://img.shields.io/badge/Engineering_Since-2015-0D1117?style=for-the-badge&labelColor=1E293B" alt="Software Engineering Since 2015" />
 </p>
 
 ---
@@ -147,6 +147,8 @@ I focus on maintainable software architecture, clean API contracts, and scalable
 
 ## Featured GitHub Projects
 
+> **Sample Public Projects:** The repositories below are sample public projects, open-source utilities, and educational collections. Most production, enterprise, and Data Science work is maintained in private client and company repositories.
+
 ### [vanta-api](https://github.com/AlirezaAghaee1996/vanta-api)
 > Reusable Node.js and Mongoose API utility package (`v1.5.2`) that transforms HTTP queries into MongoDB aggregation pipelines.
 - **Technical Scope:** Query filtering with automatic type-casting, multi-field regex search, sorting, field projection, role-bounded pagination, nested aggregation `populate()`, cursor execution (`allowDiskUse`), role-based `securityConfig`, and global Express error handling (`catchAsync`, `catchError`).
@@ -210,8 +212,10 @@ Beyond software delivery, I actively teach and mentor developers across modern w
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AlirezaAghaee1996&theme=tokyonight" alt="Alireza Aghaee Contribution Activity and Public Repository Summary" width="90%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AlirezaAghaee1996&theme=tokyonight" alt="Alireza Aghaee Commit Activity by Hour" />
 </p>
+
+> *Note: Automated GitHub language and repository statistics above reflect public repositories under `AlirezaAghaee1996` (`JavaScript`, `CSS`, `HTML`, `TypeScript`, `SCSS`). Additional production engineering (since 2015) and **Python / Data Science** projects are maintained in private repositories.*
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
