@@ -203,7 +203,7 @@ Beyond software delivery, I actively teach and mentor developers across modern w
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlirezaAghaee1996&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0&border_color=1E293B" alt="Alireza Aghaee GitHub Stats" height="175" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AlirezaAghaee1996&show_icons=true&hide_rank=true&hide=issues&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=E2E8F0&border_color=1E293B" alt="Alireza Aghaee GitHub Stats" height="175" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlirezaAghaee1996&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&border_color=1E293B" alt="Alireza Aghaee Most Used Languages" height="175" />
 </p>
 
