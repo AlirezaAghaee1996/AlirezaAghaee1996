@@ -10,14 +10,14 @@
     <img src="https://img.shields.io/badge/LinkedIn-alireza--aghaee--0D1117?style=for-the-badge&labelColor=0284C7" alt="LinkedIn Profile" />
   </a>
   <img src="https://img.shields.io/badge/Brand-Team_Vanta-0D1117?style=for-the-badge&labelColor=0E7490" alt="Team Vanta" />
-  <img src="https://img.shields.io/badge/Engineering_Since-2015-0D1117?style=for-the-badge&labelColor=1E293B" alt="Software Engineering Since 2015" />
+  <img src="https://img.shields.io/badge/Engineering_Since-2014-0D1117?style=for-the-badge&labelColor=1E293B" alt="Software Engineering Since 2014" />
 </p>
 
 ---
 
 ## Professional Summary
 
-Software engineer with **11+ years of experience** designing, building, and advising on modern web applications, backend systems, and data-driven software. Specialized in **JavaScript** and the **MERN Stack**, my engineering work spans frontend architecture, production **Node.js** and **NestJS** APIs, relational and NoSQL data modeling, and **Python** for **Data Science**.
+Software engineer with **12+ years of experience (since 2014)** designing, building, and advising on modern web applications, backend systems, and data-driven software. Specialized in **JavaScript** and the **MERN Stack**, my engineering work spans frontend architecture, production **Node.js** and **NestJS** APIs, relational and NoSQL data modeling, and **Python** for **Data Science**.
 
 I focus on maintainable software architecture, clean API contracts, and scalable backend systems. Alongside hands-on engineering, I am the founder and technical lead of **Team Vanta**—leading custom full-stack and backend delivery—and an active programming mentor helping developers build strong engineering fundamentals.
 
