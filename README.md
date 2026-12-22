@@ -233,4 +233,4 @@ Beyond software delivery, I actively teach and mentor developers across modern w
 </p>
 
 - **GitHub:** [github.com/AlirezaAghaee1996](https://github.com/AlirezaAghaee1996)
-- **LinkedIn:** [linkedin.com/in/alireza-aghaee-mern-dev](https://linkedin.com/in/alireza-aghaee-mern-dev)
+- **LinkedIn:** [linkedin.com/in/alireza-aghaee-mern-dev](https://linkedin.com/in/alireza-aghaee)
