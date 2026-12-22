@@ -6,7 +6,7 @@
   <a href="https://github.com/AlirezaAghaee1996">
     <img src="https://img.shields.io/badge/GitHub-AlirezaAghaee1996-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Profile" />
   </a>
-  <a href="https://linkedin.com/in/alireza-aghaee-mern-dev">
+  <a href="https://linkedin.com/in/alireza-aghaee">
     <img src="https://img.shields.io/badge/LinkedIn-alireza--aghaee--mern--dev-0D1117?style=for-the-badge&labelColor=0284C7" alt="LinkedIn Profile" />
   </a>
   <img src="https://img.shields.io/badge/Brand-Team_Vanta-0D1117?style=for-the-badge&labelColor=0E7490" alt="Team Vanta" />
@@ -227,7 +227,7 @@ Beyond software delivery, I actively teach and mentor developers across modern w
   <a href="https://github.com/AlirezaAghaee1996">
     <img src="https://img.shields.io/badge/GitHub-AlirezaAghaee1996-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com/in/alireza-aghaee-mern-dev">
+  <a href="https://linkedin.com/in/alireza-aghaee">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&labelColor=0284C7" alt="LinkedIn" />
   </a>
 </p>
