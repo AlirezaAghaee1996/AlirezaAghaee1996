@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/GitHub-AlirezaAghaee1996-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Profile" />
   </a>
   <a href="https://linkedin.com/in/alireza-aghaee">
-    <img src="https://img.shields.io/badge/LinkedIn-alireza--aghaee--mern--dev-0D1117?style=for-the-badge&labelColor=0284C7" alt="LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-alireza--aghaee--0D1117?style=for-the-badge&labelColor=0284C7" alt="LinkedIn Profile" />
   </a>
   <img src="https://img.shields.io/badge/Brand-Team_Vanta-0D1117?style=for-the-badge&labelColor=0E7490" alt="Team Vanta" />
   <img src="https://img.shields.io/badge/Engineering_Since-2015-0D1117?style=for-the-badge&labelColor=1E293B" alt="Software Engineering Since 2015" />
