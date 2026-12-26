@@ -234,3 +234,12 @@ Beyond software delivery, I actively teach and mentor developers across modern w
 
 - **GitHub:** [github.com/AlirezaAghaee1996](https://github.com/AlirezaAghaee1996)
 - **LinkedIn:** [linkedin.com/in/alireza-aghaee-mern-dev](https://linkedin.com/in/alireza-aghaee)
+---
+
+### Vanta Academy — Engineering Studio & Open Technical Journal
+- 🌐 **Website:** [vantaacademy.com](https://vantaacademy.com/en) · [نسخه فارسی](https://vantaacademy.com/fa)
+- 👤 **Founder Profile:** [Alireza Aghaee (علیرضا آقایی)](https://vantaacademy.com/fa/founder)
+- 📚 **Featured Engineering Guides:**
+  - [Software Design Patterns & Architecture: The Complete Engineering Reference](https://vantaacademy.com/en/blog/software-design-patterns-backend-and-frontend)
+  - [Idempotency Keys and the Transactional Outbox Pattern in Distributed Backends](https://vantaacademy.com/en/blog/idempotency-and-outbox-pattern-distributed-systems)
+  - [Architecting Bilingual Next.js Platforms for Scale and SEO](https://vantaacademy.com/en/blog/bilingual-nextjs-architecture-principles)
